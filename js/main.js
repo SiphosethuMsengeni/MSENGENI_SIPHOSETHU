@@ -2,6 +2,17 @@
 
 document.addEventListener('DOMContentLoaded', function () {
 
+    const profileImage = document.querySelector('.profile-image img');
+    if (profileImage) {
+        const showProfilePhoto = () => {
+            profileImage.parentElement.classList.add('has-photo');
+        };
+        profileImage.addEventListener('load', showProfilePhoto);
+        if (profileImage.complete && profileImage.naturalWidth > 0) {
+            showProfilePhoto();
+        }
+    }
+
     // Smooth scroll for nav links
     document.querySelectorAll('.nav-links a').forEach(link => {
         link.addEventListener('click', function (e) {

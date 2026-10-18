@@ -1,263 +1,354 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Siphosethu Msengeni | Portfolio</title>
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siphosethu Msengeni | Software Developer</title>
+  <meta name="description" content="Siphosethu Msengeni, Software Developer in Cape Town. Explore web, mobile and backend projects, skills and experience.">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="logo">Siphosethu Msengeni</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">sm<span>.</span></a>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Projects</a>
+        <a class="hide" href="#experience">Experience</a>
+        <a class="hide" href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </div>
     </nav>
+  </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <h1>Hi, I'm Siphosethu Msengeni</h1>
-            <h2>ICT Applications Development Graduate & Full Stack Developer</h2>
-            <p>Passionate about Full Stack Development, Software Engineering, and Data-Driven Solutions. Welcome to my portfolio showcasing modern web, enterprise, and blockchain projects.</p>
-            <a href="#" class="primary-btn" download>Download CV</a>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="hero-content">
+          <p class="eyebrow">Software Developer</p>
+          <h1>Hi, I'm Siphosethu <em>Msengeni</em></h1>
+          <p class="role">I build scalable web, mobile, and backend experiences for modern digital products.</p>
+          <p>Full-stack developer focused on clean code, data-driven systems, and practical solutions that deliver business impact.</p>
+          <div class="actions">
+            <a class="button primary" href="#work">View Projects</a>
+            <a class="button" href="#contact">Let's Talk</a>
+          </div>
+          <div class="social">
+            <a href="https://github.com/SiphosethuMsengeni" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/siphosethu-msengeni-2447a0307" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <p>Software Developer Intern with a strong foundation in programming, databases, and software development principles. I have completed my studies in Software Development at Cape Peninsula University of Technology, where I worked on various projects that enhanced my technical and problem-solving skills.<br><br>
-            My expertise includes React, SQL, Firebase, object-oriented programming, and full-stack development. I have developed projects such as a scooter rental system, a digital system, and a tutoring website, utilizing technologies like React, Java, Next.js, and cloud databases to create scalable and efficient applications.<br><br>
-            As an intern, I am eager to apply my skills in a professional setting, collaborate with development teams, and continue learning to grow as a software developer.</p>
-            <ul class="about-list">
-                <li>Software Developer Intern</li>
-                <li>Full Stack Development</li>
-                <li>React & Next.js</li>
-                <li>SQL & Firebase</li>
-                <li>Object-Oriented Programming</li>
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="sectiontop">
+          <p class="kicker">About</p>
+          <h2>Developer with a creative mindset and a <em>problem-solving</em> approach.</h2>
+        </div>
+
+        <div class="aboutgrid">
+          <div class="aboutcopy">
+            <p>Software Developer Intern with a strong foundation in programming, databases, and mobile/web application development. I recently completed my studies in ICT Applications Development at CPUT, with hands-on experience building projects that improve user experience and solve real-world problems.</p>
+            <p>My work spans frontend interfaces, backend logic, REST APIs, and data-focused solutions using React, Java, Node.js, SQL, Firebase, and modern software engineering practices.</p>
+            <div class="stats">
+              <div class="stat">
+                <strong>3+</strong>
+                <span>Years learning</span>
+              </div>
+              <div class="stat">
+                <strong>8</strong>
+                <span>Project builds</span>
+              </div>
+              <div class="stat">
+                <strong>100%</strong>
+                <span>Curiosity</span>
+              </div>
+            </div>
+          </div>
+
+          <figure class="profile-photo">
+            <div class="profile-image">
+              <span class="profile-fallback" aria-hidden="true">SM</span>
+              <img src="images/profile.jpg" alt="Siphosethu Msengeni">
+            </div>
+            <figcaption>ICT Applications Development graduate</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="sectiontop">
+          <p class="kicker">Skills</p>
+          <h2>Tools and technologies I use to build real products.</h2>
+        </div>
+
+        <div class="skills">
+          <article class="skillcard">
+            <div class="icon">&lt;/&gt;</div>
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Angular</li>
             </ul>
+          </article>
+
+          <article class="skillcard">
+            <div class="icon">{ }</div>
+            <h3>Backend</h3>
+            <ul>
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Node.js</li>
+              <li>PHP</li>
+              <li>GitHub &amp; GitLab</li>
+            </ul>
+          </article>
+
+          <article class="skillcard">
+            <div class="icon">DB</div>
+            <h3>Data &amp; Analytics</h3>
+            <ul>
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>Python</li>
+              <li>Excel</li>
+              <li>Firebase</li>
+            </ul>
+          </article>
+
+          <article class="skillcard">
+            <div class="icon">✦</div>
+            <h3>Mobile &amp; Emerging</h3>
+            <ul>
+              <li>Android</li>
+              <li>UI/UX</li>
+              <li>Blockchain</li>
+              <li>Design systems</li>
+              <li>Problem solving</li>
+            </ul>
+          </article>
         </div>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2>Skills</h2>
-            <div class="skills-list" style="flex-direction:column;align-items:center;gap:30px;">
-                <div>
-                    <strong>Frontend:</strong>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" width="24"> HTML</span>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" width="24"> CSS</span>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="24"> JavaScript</span>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="24"> React</span>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular" width="24"> Angular</span>
-                </div>
-                <div>
-                    <strong>Backend:</strong>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="24"> Java</span>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" width="24"> Spring Boot</span>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="24"> Node.js</span>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="24"> PHP</span>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="24"> GitHub</span>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" alt="GitLab" width="24"> GitLab</span>
-                </div>
-                <div>
-                    <strong>Database & Analytics:</strong>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" width="24"> SQL</span>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="24"> Python</span>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Excel" width="24"> Excel</span>
-                </div>
-                <div>
-                    <strong>Mobile & Emerging Tech:</strong>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="Android" width="24"> Android</span>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" width="24"> Firebase</span>
-                    <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bitcoin/bitcoin-original.svg" alt="Blockchain" width="24"> Blockchain</span>
-                </div>
-            </div>
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="sectiontop">
+          <p class="kicker">Projects</p>
+          <h2>Selected work that reflects my skills and interests.</h2>
         </div>
+
+        <div class="projects">
+          <article class="project">
+            <div class="projectart art1">
+              <div class="big">Taxi</div>
+              <div class="artmark">↗</div>
+            </div>
+            <h3>Taxi App</h3>
+            <p>Full-stack taxi booking platform with ride requests, driver tracking, authentication, and a responsive user experience.</p>
+            <div class="tags">
+              <span>React</span>
+              <span>Spring Boot</span>
+              <span>MySQL</span>
+            </div>
+            <details>
+              <summary>Project details</summary>
+              <p>Built a booking flow for customers and drivers, with secure endpoints and a streamlined backend.</p>
+            </details>
+          </article>
+
+          <article class="project">
+            <div class="projectart art2">
+              <div class="big">To-Do</div>
+              <div class="artmark">✓</div>
+            </div>
+            <h3>To-Do App</h3>
+            <p>Task management application with CRUD functionality, persistent storage, and user-specific productivity tracking.</p>
+            <div class="tags">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+            </div>
+            <details>
+              <summary>Project details</summary>
+              <p>Focused on a clean UI and reliable task workflow for everyday personal productivity.</p>
+            </details>
+          </article>
+
+          <article class="project">
+            <div class="projectart art3">
+              <div class="big">Mindset</div>
+              <div class="artmark">◎</div>
+            </div>
+            <h3>Mindset Coaching</h3>
+            <p>Web platform for personal growth, coaching tracking, and interactive educational content.</p>
+            <div class="tags">
+              <span>JavaScript</span>
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+            <details>
+              <summary>Project details</summary>
+              <p>Created a design-focused experience with strong storytelling and clear conversion paths.</p>
+            </details>
+          </article>
+
+          <article class="project">
+            <div class="projectart art4">
+              <div class="big">Vote</div>
+              <div class="artmark">∞</div>
+            </div>
+            <h3>Voting System</h3>
+            <p>Secure online voting experience with authentication, result reporting, and a structured decision workflow.</p>
+            <div class="tags">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>MongoDB</span>
+            </div>
+            <details>
+              <summary>Project details</summary>
+              <p>Designed for transparency and usability with real-world election and polling scenarios.</p>
+            </details>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2>Projects</h2>
-            <div class="project-cards">
-                <div class="project-card">
-                    <h3>Taxi App</h3>
-                    <p>Full-stack taxi booking platform featuring ride requests, driver tracking, authentication, and responsive mobile-friendly design.</p>
-                    <p><strong>Tech Stack:</strong> React, Spring Boot, MySQL, REST API</p>
-                    <a href="https://github.com/SiphosethuMsengeni/TaxiApp.git" target="_blank">GitHub</a>
-                </div>
-                <div class="project-card">
-                    <h3>To-Do App</h3>
-                    <p>Task management web app with CRUD operations, user authentication, and persistent storage.</p>
-                    <p><strong>Tech Stack:</strong> React, Node.js, MongoDB</p>
-                    <a href="https://github.com/SiphosethuMsengeni/To_DoApp.git" target="_blank">GitHub</a>
-                </div>
-                <div class="project-card">
-                    <h3>Mindset Coaching</h3>
-                    <p>Web platform for mindset coaching, personal growth tracking, and interactive coaching sessions.</p>
-                    <p><strong>Tech Stack:</strong> JavaScript, HTML, CSS</p>
-                    <a href="https://github.com/SiphosethuMsengeni/MindsetCoaching.git" target="_blank">GitHub</a>
-                </div>
-                <div class="project-card">
-                    <h3>Voting System</h3>
-                    <p>Secure online voting system for elections and polls, featuring authentication and results visualization.</p>
-                    <p><strong>Tech Stack:</strong> Node.js, Express, MongoDB</p>
-                    <a href="https://github.com/SiphosethuMsengeni/VotingSystem.git" target="_blank">GitHub</a>
-                </div>
-                <div class="project-card">
-                    <h3>UI/UX Design (Figma)</h3>
-                    <p>Professional UI/UX design project created in Figma. Includes interactive prototypes and modern design systems.</p>
-                    <a href="https://sage-middle-51284955.figma.site/" target="_blank">View Figma Project</a>
-                </div>
-            </div>
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="sectiontop">
+          <p class="kicker">Experience</p>
+          <h2>Professional exposure and work culture.</h2>
         </div>
+
+        <div class="job-list">
+          <div class="job">
+            <div class="jobtime">2024 — Present</div>
+            <div>
+              <h3>Data &amp; AI Researcher <b>• Edge Training</b></h3>
+              <p>Worked on research, data collection, and analysis to uncover trends and support AI-driven solutions for training programs.</p>
+            </div>
+          </div>
+
+          <div class="job">
+            <div class="jobtime">2023 — 2024</div>
+            <div>
+              <h3>Full Stack Developer <b>• Plum Systems</b></h3>
+              <p>Built and maintained responsive web apps using HTML, CSS, JavaScript, Node.js, and database-backed systems with a focus on usability and efficiency.</p>
+            </div>
+          </div>
+
+          <div class="job">
+            <div class="jobtime">2022 — 2023</div>
+            <div>
+              <h3>Customer Service Crew <b>• McDonald's</b></h3>
+              <p>Delivered high-quality service in a fast-paced environment while developing teamwork, communication, and problem-solving skills.</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <h2>Experience</h2>
-            <div class="project-cards">
-                <div class="project-card">
-                    <h3>Edge Training</h3>
-                    <p><strong>Data & AI Researcher</strong></p>
-                    <ul>
-                        <li>Worked on data collection, analysis, and AI research.</li>
-                        <li>Assisted in building insights from datasets and supporting AI-driven solutions for training and research programs.</li>
-                    </ul>
-                </div>
-                <div class="project-card">
-                    <h3>Plum Systems</h3>
-                    <p><strong>Full Stack Developer</strong></p>
-                    <ul>
-                        <li>Built and maintained full stack web applications using HTML, CSS, JavaScript, Node.js, and databases.</li>
-                        <li>Worked on APIs, UI improvements, and backend logic.</li>
-                    </ul>
-                </div>
-                <div class="project-card">
-                    <h3>McDonald's</h3>
-                    <p><strong>Customer Service Crew</strong></p>
-                    <ul>
-                        <li>Developed strong teamwork, communication, and customer service skills in a fast-paced environment.</li>
-                    </ul>
-                </div>
-            </div>
+    <section class="section" id="achievements">
+      <div class="wrap">
+        <div class="sectiontop">
+          <p class="kicker">Achievements</p>
+          <h2>Education, awards and milestones.</h2>
         </div>
-    </section>
-    <!-- Certifications & Achievements Section -->
-    <section id="certifications" class="certifications">
-        <div class="container">
-            <h2>Certifications & Achievements</h2>
-            <div class="project-cards">
-                <div class="project-card">
-                    <h3>Hackathons</h3>
-                    <ul>
-                        <li>Participated in Moodtalk AI Challenge (2025)</li>
-                        <li>Blockchain Hackathon Finalist (2024)</li>
-                    </ul>
-                </div>
-                <div class="project-card">
-                    <h3>Certifications</h3>
-                    <ul>
-                        <li>Certified Java Developer (Oracle)</li>
-                        <li>Google Data Analytics Certificate</li>
-                        <li><a href="Letter%20of%20Completion.pdf" download>Letter of Completion (PDF)</a></li>
-                    </ul>
-                </div>
-                <div class="project-card">
-                    <h3>Training & Events</h3>
-                    <ul>
-                        <li>Edge Training IT Bootcamp</li>
-                        <li>CPUT Blockchain Seminar</li>
-                    </ul>
-                </div>
-            </div>
+
+        <div class="education">
+          <div>
+            <p class="kicker">Education</p>
+            <h3>Diploma in ICT: Applications Development</h3>
+          </div>
+          <p>Cape Peninsula University of Technology</p>
         </div>
+
+        <div class="award" style="margin-top:20px;">
+          <div class="icon">★</div>
+          <div>
+            <h3>Hackathons &amp; certifications</h3>
+            <p>Participated in AI and blockchain challenges, completed software and analytics training, and received a Letter of Completion in digital development.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2>Contact</h2>
-            <form id="contactForm">
-                <input type="text" name="name" placeholder="Your Name" required>
-                <input type="email" name="email" placeholder="Your Email" required>
-                <textarea name="message" placeholder="Your Message" required></textarea>
-                <button type="submit" class="primary-btn">Send Message</button>
-            </form>
-            <div class="contact-links" style="margin-top:30px;">
-                <a href="mailto:siphosethu@email.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Email" width="20"> Email</a>
-                <a href="tel:0642792260"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Phone" width="20"> 064 279 2260</a>
-                <a href="https://github.com/SiphosethuMsengeni" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="20"> GitHub</a>
-                <a href="https://www.linkedin.com/in/siphosethu-msengeni-2447a0307" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="20"> LinkedIn</a>
-            </div>
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="sectiontop">
+          <p class="kicker">Contact</p>
+          <h2>Let's build something meaningful together.</h2>
         </div>
-    </section>
 
-    <!-- Graduation Section -->
-    <section class="graduation-section">
-        <div class="graduation-container">
-            <div class="graduation-slider">
-                <div class="slides fade">
-                    <img src="images/formal.png" alt="Graduation">
-                </div>
-                <div class="slides fade">
-                    <img src="images/_MG_2699.jpg" alt="Graduation">
-                </div>
-                <div class="slides fade">
-                    <img src="images/_MG_2694.jpg" alt="Graduation">
-                </div>
-                <div class="slides fade">
-                    <img src="images/_MG_2718.jpg" alt="Graduation">
-                </div>
-                <div class="slides fade">
-                    <img src="images/_MG_2720.jpg" alt="Graduation">
-                </div>
+        <div class="contactgrid">
+          <form id="contactForm" aria-label="Contact form">
+            <div class="fieldrow">
+              <div>
+                <label for="name">Name</label>
+                <input id="name" type="text" name="name" placeholder="Your name" required>
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" type="email" name="email" placeholder="Your email" required>
+              </div>
             </div>
-            <div class="graduation-content">
-                <h1>Graduation</h1>
-                <h2>Cape Peninsula University of Technology</h2>
-                <p>ICT Graduate specializing in Applications Development, software engineering, web development, and enterprise systems.</p>
-                <div class="graduation-details">
-                    <div class="detail-card">
-                        <h3>Qualification</h3>
-                        <p>Diploma in ICT</p>
-                    </div>
-                    <div class="detail-card">
-                        <h3>Specialization</h3>
-                        <p>Applications Development</p>
-                    </div>
-                    <div class="detail-card">
-                        <h3>Skills</h3>
-                        <p>HTML, CSS, JavaScript, Angular, React, Java, Spring Boot, SQL, Node.js</p>
-                    </div>
-                </div>
-                <button class="grad-btn">Download CV</button>
-            </div>
-        </div>
-    </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>Designed and developed by Siphosethu Msengeni using React, JavaScript, and modern web technologies.<br>
-            &copy; 2026 Siphosethu Msengeni. All rights reserved.</p>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project" required></textarea>
+
+            <button class="button primary" type="submit">Send Message</button>
+            <p class="formnote">I typically reply within 24 to 48 hours.</p>
+          </form>
+
+          <div class="contactlist">
+            <div class="contactcard">
+              <div class="icon">✉</div>
+              <div>
+                <small>Email</small>
+                <a href="mailto:siphosethu.msengeni@gmail.com">siphosethu.msengeni@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contactcard">
+              <div class="icon">☎</div>
+              <div>
+                <small>Phone</small>
+                <a href="tel:0642792260">064 279 2260</a>
+              </div>
+            </div>
+
+            <div class="contactcard">
+              <div class="icon">◎</div>
+              <div>
+                <small>Location</small>
+                <a href="#">Cape Town, South Africa</a>
+              </div>
+            </div>
+          </div>
         </div>
-    </footer>
-    <!-- Floating Hire Me Button -->
-    <button class="hire-me-btn" onclick="window.location.href='#contact'">🚀 Hire Me</button>
-    <script defer src="js/main.js"></script>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <p>&copy; 2026 Siphosethu Msengeni. All rights reserved.</p>
+      <div class="social">
+        <a href="https://github.com/SiphosethuMsengeni" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/siphosethu-msengeni-2447a0307" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="js/main.js"></script>
 </body>
 </html>
