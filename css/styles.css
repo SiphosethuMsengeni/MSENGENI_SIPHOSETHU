@@ -372,6 +372,21 @@ h3 {
   color: #57426e;
 }
 
+.art5 {
+  background:
+    radial-gradient(circle at 88% 18%, #fff8f1 0 11%, transparent 11.5%),
+    linear-gradient(135deg, #f3d9d4, #ead7e6 58%, #d9e7dc);
+  color: #684f63;
+}
+
+.boutique-label {
+  display: block;
+  margin-top: 5px;
+  font-size: 9px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
 .big {
   font: 28px/1.15 Georgia, serif;
 }
@@ -415,6 +430,22 @@ h3 {
 .project summary {
   cursor: pointer;
   color: var(--mint);
+}
+
+.project-links {
+  display: flex;
+  gap: 18px;
+  margin: 0 18px 18px;
+  font-size: 11px;
+}
+
+.project-links a {
+  color: var(--mint);
+}
+
+.project-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .project details p {
